@@ -43,6 +43,7 @@ Value-based investment is like finding special toys that are on sale at the stor
 - [Guru Focus](https://www.gurufocus.com/)
 - [Stock Analysis On](https://www.stock-analysis-on.net/NASDAQ/Company/Microsoft-Corp/DCF/DDM)
 - [Trading View](https://www.tradingview.com/markets/stocks-usa/sectorandindustry-sector/electronic-technology/)
+- [KeepRule](https://keeprule.com/) - Free database of 1,377 investment principles from 26 legendary investors (Buffett, Munger, Graham, etc.) with AI chat and psychology test
 #### Commercials
 - https://www.patreon.com/dividendology/posts
 
